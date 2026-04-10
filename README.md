@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Nathan 👋
 
-<!--
-**NGoutcher/NGoutcher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Assistant Vice President Software Engineer @ Barclays  
+Full-stack developer focused on building scalable, data-driven systems.
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+- Java (Spring Boot)
+- React / TypeScript
+- Node.js
+- MongoDB
+- CI/CD (Jenkins, OpenShift)
+- Grafana & Data Visualisation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm focused on
+- Building clean, maintainable backend systems
+- Improving system design and architecture
+- Working with data-driven platforms and dashboards
+
+## 📫 Connect
+- LinkedIn: https://www.linkedin.com/in/nathan-goutcher/
